@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<http://kunz.corrupt.ch/products/tal-noisemaker> ui:ui <http://zynthian.org/plugins/zyngui/user/noize_mak3r#noize_mak3r> .
+
+<http://zynthian.org/plugins/zyngui/user/noize_mak3r#noize_mak3r>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_noize_mak3r.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_noize_mak3r.html> .
