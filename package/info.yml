@@ -4,7 +4,7 @@ icon: "Art/zui_control_widget_noize_mak3r.png"
 author: "dmtry3"
 license: "GPL-3.0-or-later"
 source_url: "https://github.com/dmtry3/noize_mak3r.zyngui.git"
-size: "20 KB"
+size: "28 KB"
 content: "zynthian-plugins/lv2-widgets/noize_mak3r.zyngui.lv2"
 description: |
   Touch workstation widget for Noize Mak3r LV2 plugin on Zynthian Tomita.
